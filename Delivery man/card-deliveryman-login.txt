@@ -1,0 +1,14 @@
+As a Delivery Man, I want to log in using my username and password so that I can view the deliveries assigned to me.
+
+Acceptance Criteria
+
+The login page must contain username and password fields.
+
+The system must validate the entered credentials.
+
+Valid credentials must open the Delivery Man dashboard.
+
+The dashboard must display deliveries assigned to the logged-in delivery man.
+
+Invalid credentials must display a generic error message.
+

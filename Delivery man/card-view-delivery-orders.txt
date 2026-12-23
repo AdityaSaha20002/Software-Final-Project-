@@ -1,0 +1,18 @@
+Card: Delivery Man : Login
+
+List: Product Back Log
+
+Actor: Delivery Man
+
+Description: As a Delivery Man, I want to log in using my username and password so that I can view the deliveries assigned to me.
+
+Acceptance Criteria:
+1. The login page must contain username and password fields.
+2. The system must validate the entered credentials.
+3. Valid credentials must open the Delivery Man dashboard.
+4. The dashboard must display deliveries assigned to the logged-in delivery man.
+5. Invalid credentials must display a generic error message.
+
+Status: In Progress
+
+Assigned to: Oishi Roy
