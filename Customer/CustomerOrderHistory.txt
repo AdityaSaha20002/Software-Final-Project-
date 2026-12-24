@@ -1,0 +1,29 @@
+CUSTOMER ORDER HISTORY
+======================
+
+Purpose
+-------
+Allow customers to review their own previous and current orders.
+
+Suggested functions
+-------------------
+- View a list of the customer's orders.
+- Open an order to view its details.
+- View order date and total amount.
+- View current order status.
+
+Possible order statuses (confirm with the team)
+-----------------------------------------------
+- Pending
+- Confirmed
+- Processing
+- Shipped
+- Delivered
+- Cancelled
+
+Rules
+-----
+- A customer must only see their own orders.
+- Order details should be read-only unless the project explicitly allows
+  a customer action such as cancellation.
+- Display clear messages when there are no previous orders.
