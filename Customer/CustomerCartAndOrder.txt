@@ -1,0 +1,41 @@
+CUSTOMER CART AND ORDER
+=======================
+
+Purpose
+-------
+Allow customers to select medicines and submit an order.
+
+Suggested cart functions
+-----------------------
+- Add an available medicine to the cart.
+- Change the quantity.
+- Remove an item.
+- View item prices and subtotal.
+- Review the cart before placing an order.
+
+Suggested order process
+-----------------------
+1. The customer adds medicines to the cart.
+2. The customer reviews the selected items and quantities.
+3. The system checks availability and current prices.
+4. The customer confirms the order and provides delivery details.
+5. The system creates the order.
+6. The system displays an order confirmation or reference number.
+
+Important rules
+---------------
+- Quantity must be a positive number.
+- Do not accept an order for more stock than is available.
+- Calculate totals using the current price stored by the system.
+- Do not treat an order as paid unless payment is confirmed.
+- The team must define supported payment and delivery methods.
+
+Suggested order information
+---------------------------
+- Order ID
+- Customer ID
+- Order date
+- Ordered items and quantities
+- Total amount
+- Delivery address
+- Order status

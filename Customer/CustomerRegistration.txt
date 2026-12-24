@@ -1,0 +1,38 @@
+CUSTOMER REGISTRATION
+=====================
+
+Purpose
+-------
+Allow a new customer to create an account.
+
+Suggested input fields
+----------------------
+- Full name
+- Email address
+- Phone number
+- Address
+- Password
+- Confirm password
+
+Suggested process
+-----------------
+1. The customer opens the registration page or form.
+2. The customer enters the required information.
+3. The system checks that required fields are completed.
+4. The system validates the email and phone number.
+5. The system checks whether the email is already registered.
+6. The system securely stores the account information.
+7. The system displays a registration success message.
+
+Possible error messages
+-----------------------
+- Please complete all required fields.
+- Enter a valid email address.
+- The email address is already registered.
+- Passwords do not match.
+- Registration could not be completed.
+
+Security
+--------
+Passwords must be hashed using an appropriate password-hashing method.
+Do not save or display a customer's plain-text password.

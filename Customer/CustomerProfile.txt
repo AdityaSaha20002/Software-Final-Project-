@@ -1,0 +1,33 @@
+CUSTOMER PROFILE
+================
+
+Purpose
+-------
+Allow a logged-in customer to view and update personal account details.
+
+Suggested profile information
+-----------------------------
+- Customer ID (read-only)
+- Full name
+- Email address
+- Phone number
+- Delivery address
+
+Suggested operations
+--------------------
+- View profile
+- Edit permitted profile fields
+- Save changes
+- Cancel changes
+
+Validation
+----------
+- Required fields cannot be blank.
+- Email address must have a valid format.
+- Phone number must follow the project's accepted format.
+- The system should show a confirmation after a successful update.
+
+Privacy
+-------
+Only the account owner and authorized system personnel should be able
+to access the customer's personal information.

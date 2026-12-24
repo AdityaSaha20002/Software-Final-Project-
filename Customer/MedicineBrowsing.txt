@@ -1,0 +1,32 @@
+MEDICINE BROWSING AND SEARCH
+============================
+
+Purpose
+-------
+Allow customers to find medicines and view information before ordering.
+
+Suggested functions
+-------------------
+- View the medicine catalogue.
+- Search by medicine name.
+- View medicine details.
+- View price.
+- View availability or stock status.
+- View relevant usage or product information entered by authorized staff.
+
+Suggested medicine details
+--------------------------
+- Medicine ID
+- Medicine name
+- Category
+- Description
+- Unit price
+- Availability
+
+Rules
+-----
+- Show only medicines that are permitted for customer viewing.
+- Do not allow customers to change medicine price or stock quantity.
+- The system should clearly show when an item is unavailable.
+- Prescription-only medicine handling must follow the project's rules
+  and applicable requirements.

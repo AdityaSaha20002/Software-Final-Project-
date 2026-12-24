@@ -1,0 +1,31 @@
+CUSTOMER LOGIN AND LOGOUT
+=========================
+
+Purpose
+-------
+Allow registered customers to access and safely leave their accounts.
+
+Suggested login fields
+---------------------
+- Email address
+- Password
+
+Login process
+-------------
+1. The customer enters an email address and password.
+2. The system checks that both fields are provided.
+3. The system verifies the credentials.
+4. If they are correct, the customer is taken to the customer area.
+5. If they are incorrect, the system displays a general error message.
+
+Logout process
+--------------
+1. The customer selects Logout.
+2. The system ends the active session.
+3. The system returns the customer to the login page or home page.
+
+Security
+--------
+- Do not reveal whether an email address or password alone was incorrect.
+- Do not store plain-text passwords.
+- Protect customer sessions using the security approach selected by the team.

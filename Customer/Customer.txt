@@ -1,0 +1,39 @@
+CUSTOMER MODULE - OVERVIEW
+==========================
+
+Objective
+---------
+The Customer module allows customers to use the Pharmacy Management
+System to browse medicines and manage their orders.
+
+Main features (proposed)
+------------------------
+- Customer registration
+- Customer login and logout
+- View and update customer profile
+- Browse and search medicines
+- View medicine details and availability
+- Add medicines to a shopping cart
+- Place an order
+- View order status
+- View previous orders
+
+Customer information (suggested)
+--------------------------------
+- Customer ID
+- Full name
+- Email address
+- Phone number
+- Delivery address
+- Password (must be stored securely; never store plain-text passwords)
+
+Validation
+----------
+- Required fields must not be empty.
+- Email address should have a valid format.
+- Phone number should follow the format required by the project.
+- A customer account should have a unique identifier and login email.
+
+Note
+----
+Confirm the final feature list and data fields with the project team.

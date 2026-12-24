@@ -1,0 +1,48 @@
+CUSTOMER MODULE - BASIC TEST CASES
+===================================
+
+Registration
+------------
+1. Submit registration with all valid information.
+   Expected: Account is created.
+2. Leave a required field blank.
+   Expected: A validation message appears.
+3. Register using an email that already exists.
+   Expected: Duplicate registration is rejected.
+4. Enter different password and confirmation values.
+   Expected: Registration is rejected.
+
+Login
+-----
+5. Log in with correct credentials.
+   Expected: Customer reaches the customer area.
+6. Log in with incorrect credentials.
+   Expected: Access is denied and an error message appears.
+7. Submit empty login fields.
+   Expected: Required-field validation appears.
+
+Profile
+-------
+8. Update profile with valid information.
+   Expected: Changes are saved.
+9. Enter invalid profile information.
+   Expected: The system shows a validation message.
+
+Medicine and order
+------------------
+10. Search for an existing medicine.
+    Expected: Matching medicine information appears.
+11. Search for a medicine that does not exist.
+    Expected: A no-results message appears.
+12. Add an available medicine to the cart.
+    Expected: The medicine appears in the cart.
+13. Try to order more medicine than available stock.
+    Expected: The system rejects or adjusts the quantity.
+14. Place an order with valid details.
+    Expected: An order confirmation is displayed.
+15. View order history.
+    Expected: Only the logged-in customer's orders appear.
+
+Note
+----
+Update these test cases to match the final implementation and project rules.
