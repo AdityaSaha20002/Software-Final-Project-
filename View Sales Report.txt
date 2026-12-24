@@ -1,0 +1,6 @@
+Card: View Sales Report
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer views sales reports so that they can track monthly and yearly profit.
+Status: Done
+Assigned to: Shah Abu Musa

@@ -1,0 +1,6 @@
+Card: Remove Medicine
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer removes medicine so that discontinued or expired items stop showing up for sale.
+Status: Done
+Assigned to: Shah Abu Musa

@@ -1,0 +1,6 @@
+Card: Search Medicine
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer searches for medicine so that they can check current stock levels.
+Status: Done
+Assigned to: Shah Abu Musa

@@ -1,0 +1,6 @@
+Card: View Medicine List
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer views the medicine list so that they can monitor stock levels at a glance.
+Status: Done
+Assigned to: Shah Abu Musa
