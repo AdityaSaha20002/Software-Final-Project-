@@ -1,0 +1,6 @@
+Card: Add Medicine
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer adds new medicine so that newly stocked products become searchable and available for sale.
+Status: Done
+Assigned to: Shah Abu Musa

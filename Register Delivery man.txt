@@ -1,0 +1,6 @@
+Card: Register Delivery Man
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer creates a new delivery man profile so that deliveries can be assigned to them once they are added to the system.
+Status: Done
+Assigned to: Shah Abu Musa

@@ -1,0 +1,7 @@
+8. Remove Staff
+Card: Remove Staff
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer removes staff members so that former employees can no longer access the system.
+Status: Done
+Assigned to: Shah Abu Musa

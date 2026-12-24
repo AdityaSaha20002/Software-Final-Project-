@@ -1,0 +1,6 @@
+Card: Remove Delivery Man
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer removes a delivery man so that they no longer have system access once they are offboarded.
+Status: Done
+Assigned to: Shah Abu Musa

@@ -1,0 +1,7 @@
+2. Login
+Card: Login
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer logs in using a username and password so that they can securely access the features assigned to their role.
+Status: Done
+Assigned to: Shah Abu Musa

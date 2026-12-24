@@ -1,0 +1,6 @@
+Card: View Customer List
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer views the customer list so that they have a complete picture of who the store serves.
+Status: Done
+Assigned to: Shah Abu Musa

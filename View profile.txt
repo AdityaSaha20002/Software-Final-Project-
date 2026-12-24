@@ -1,0 +1,7 @@
+3. View Profile
+Card: View Profile
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer views their own profile details so that they can confirm their registered information is correct.
+Status: Done
+Assigned to: Shah Abu Musa

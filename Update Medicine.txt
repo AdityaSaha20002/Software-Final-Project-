@@ -1,0 +1,6 @@
+Card: Update Medicine
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer updates medicine information so that everyone working from the system sees accurate details.
+Status: Done
+Assigned to: Shah Abu Musa

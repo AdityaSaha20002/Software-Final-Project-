@@ -1,0 +1,6 @@
+Card: Register Store Officer
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer creates a new store officer profile so that access to the system is officially registered and traceable.
+Status: Done
+Assigned to: Shah Abu Musa

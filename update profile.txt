@@ -1,0 +1,7 @@
+4. Update Profile
+Card: Update Profile
+List: 5. Done
+Actor: Store Officer
+Description: Store Officer updates their personal information so that their records stay accurate over time.
+Status: Done
+Assigned to: Shah Abu Musa
